@@ -47,9 +47,9 @@ def enabled() -> bool:
 def _port() -> int:
     # Same source as mcp_hub.hub_port, read here so this module imports nothing of TTTOS (mcp_store imports it).
     try:
-        return int(os.getenv("JAVIS_PORT", "7777"))
+        return int(os.getenv("JAVIS_PORT", "7779"))
     except ValueError:
-        return 7777
+        return 7779
 
 
 def env_for(conn_id: str) -> dict:

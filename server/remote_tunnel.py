@@ -210,9 +210,9 @@ def install_binary() -> str:
 
 def local_port() -> int:
     try:
-        return int(os.getenv("JAVIS_PORT", "7777"))
+        return int(os.getenv("JAVIS_PORT", "7779"))
     except ValueError:
-        return 7777
+        return 7779
 
 
 def local_target() -> str:

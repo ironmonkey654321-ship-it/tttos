@@ -238,7 +238,7 @@ def start_server(mode, port=""):
         host = os.getenv("JAVIS_HOST", "127.0.0.1")
         logf = open(us.STATE_DIR / "javis.log", "a", encoding="utf-8")
         subprocess.Popen(   # noqa: JAVIS_CONSOLE - server mới phải sống lâu hơn updater
-            [venv_python(), "-m", "uvicorn", "main:app", "--host", host, "--port", str(port or "7777")],
+            [venv_python(), "-m", "uvicorn", "main:app", "--host", host, "--port", str(port or "7779")],
             cwd=str(ROOT / "server"), stdout=logf, stderr=subprocess.STDOUT,
             start_new_session=True,
             env={**os.environ, "JAVIS_STATE_DIR": os.getenv("JAVIS_STATE_DIR", str(us.STATE_DIR))})
@@ -535,7 +535,7 @@ def main():
     ap.add_argument("--old-sha", default="")
     ap.add_argument("--old-version", default="")
     ap.add_argument("--target", default="")
-    ap.add_argument("--port", default=os.getenv("JAVIS_PORT", "7777"))
+    ap.add_argument("--port", default=os.getenv("JAVIS_PORT", "7779"))
     ap.add_argument("--server-pid", type=int, default=0,
                     help="PID server đang chạy (để chế độ nohup kill đúng tiến trình)")
     ap.add_argument("--systemd-worker", action="store_true",

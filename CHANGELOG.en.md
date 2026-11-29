@@ -8,6 +8,13 @@ English entries start at 0.66.0. Every earlier release is described in the Vietn
 
 Format: each release is a `## [x.y.z] - date` block, with changes grouped under `### Added / Fixed / Improved / Security`.
 
+## [0.551.4] - 2026-11-29
+### Fixed
+- **The default port is now 7779.** A fresh install runs on 7779 and no longer collides with the original Javis on 7777. A machine running on 7777 with no `JAVIS_PORT` in `.env` will move to 7779 after updating; to keep 7777, add `JAVIS_PORT=7777` to `.env`.
+- **The OAuth sign-in link and internal channel calls point to 7779**, not back to the 7777 instance.
+- **The Cloudflare, Tailscale and remote-access messages say TTTOS** instead of Javis.
+- **The "thinking" line in the chat says TTTOS** (Vietnamese and English).
+
 ## [0.551.3] - 2026-11-12
 ### Fixed
 - **The Reply judge item is always in the "..." menu of a bot card.** It used to appear only for a bot in Auto-judge mode, so many people could not find it.

@@ -6,6 +6,13 @@ Lịch sử phiên bản TTTOS. Bản mới nhất ở trên cùng. Xem ngay tro
 
 Định dạng: mỗi phiên bản là một khối `## [x.y.z] - ngày`, bên dưới nhóm thay đổi theo `### Thêm mới / Sửa lỗi / Cải thiện / Bảo mật`.
 
+## [0.551.4] - 2026-11-29
+### Sửa lỗi
+- **Cổng mặc định là 7779.** Bản cài mới chạy ở 7779, không còn đụng cổng 7777 của bản Javis gốc. Máy đang chạy 7777 mà không có `JAVIS_PORT` trong `.env` sẽ chuyển sang 7779 sau khi cập nhật; muốn giữ 7777 thì thêm `JAVIS_PORT=7777` vào `.env`.
+- **Link đăng nhập OAuth và kênh gọi nội bộ trỏ đúng 7779**, không quay về bản 7777.
+- **Chữ TTTOS thay chữ Javis** ở các câu báo khi mở Internet, Cloudflare và Tailscale.
+- **Câu "đang suy nghĩ" trong khung chat là TTTOS** (tiếng Việt và tiếng Anh).
+
 ## [0.551.3] - 2026-11-12
 ### Sửa lỗi
 - **Mục Bộ phán xử luôn có trong menu "..." của thẻ bot.** Trước đây nó chỉ hiện khi bot ở chế độ Tự đánh giá, nên nhiều người tìm không thấy.

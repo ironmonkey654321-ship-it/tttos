@@ -5,6 +5,9 @@ html.tttos-on .rail-item[data-page="packs"].active:not(.tttos-rail) {
 html.tttos-on .rail-item[data-page="packs"].active:not(.tttos-rail)::before,
 html.tttos-on .rail-item[data-page="packs"].active:not(.tttos-rail)::after { display: none !important; }
 
+/* Chỉ còn một dòng TTTOS Store: ẩn dòng kho gốc (data-page="packs" không phải dòng của plugin). */
+html.tttos-chi .rail-item[data-page="packs"]:not(.tttos-rail) { display: none !important; }
+
 /* nhãn trên thẻ */
 .tttos-caitu { font-size: 12px; opacity: .75; margin: 4px 0; }
 .tttos-ton { font-size: 12px; margin: 4px 0; padding: 2px 8px; border-radius: 6px; display: inline-block; }

@@ -14,13 +14,19 @@
 
   var KEY = "tttos.mode", TEN = "TTTOS Store", PHU = "Kho gói riêng của TTTOS: trợ lý, kỹ năng, kết nối, công cụ";
   var BASE = "/ext/tttos-store/";
+  // Chủ máy 02/12/2026: bản TTTOS chỉ còn MỘT dòng TTTOS Store trên thanh bên. Dòng kho gốc bị ẩn, mọi lối
+  // mở trang kho (thanh bên, menu linh vật, nút Store ở trang khác) đều vào kho TTTOS.
+  var CHI_TTTOS = true;
   var dangBam = false;
   var T = window.TTTOS = window.TTTOS || {};
   T.ds = {};            // id -> gói, theo lần tải /packs/store gần nhất (cả hai chế độ)
 
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   T.esc = esc;
-  function mode() { try { return sessionStorage.getItem(KEY) === "tttos" ? "tttos" : "javis"; } catch (e) { return "javis"; } }
+  function mode() {
+    if (CHI_TTTOS) return "tttos";
+    try { return sessionStorage.getItem(KEY) === "tttos" ? "tttos" : "javis"; } catch (e) { return "javis"; }
+  }
   T.mode = mode;
   function datMode(m) { try { sessionStorage.setItem(KEY, m); } catch (e) {} capNhat(); }
   function nav() { try { return window.Alpine && Alpine.store("nav"); } catch (e) { return null; } }
@@ -148,6 +154,7 @@
   function ganDong() {
     var js = document.querySelector('button.rail-item[data-page="packs"]');
     if (!js) return;
+    if (CHI_TTTOS) document.documentElement.classList.add("tttos-chi");
     if (!js.__tttosNghe) {
       js.__tttosNghe = true;
       js.addEventListener("click", function () {

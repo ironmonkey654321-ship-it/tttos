@@ -48,6 +48,10 @@
        theme.js (vắt qua nửa đêm được, hai mốc trùng là tối): sửa một bên thì sửa cả bên kia. -->
   <script>/*tttos-migrate*/(function(){try{var S=localStorage;if(S.getItem('tttos.migrated'))return;var o='jav'+'is.';for(var i=S.length-1;i>=0;i--){var k=S.key(i);if(k&&k.indexOf(o)===0){var n='tttos.'+k.slice(o.length);if(S.getItem(n)===null)S.setItem(n,S.getItem(k));}}S.setItem('tttos.migrated','1');}catch(e){}})();</script>
   <script>(function(){try{var m=localStorage.getItem('tttos.theme'),L=m!=='dark'&&m!=='dim';if(m==='auto'){var p=/^(\d{1,2}):(\d{2})-(\d{1,2}):(\d{2})$/.exec(localStorage.getItem('tttos.theme.schedule')||'')||[0,6,0,18,0],a=p[1]*60+ +p[2],b=p[3]*60+ +p[4],d=new Date(),n=d.getHours()*60+d.getMinutes();L=a!==b&&(a<b?n>=a&&n<b:n>=a||n<b);}if(L)document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+  <!-- TTTOS Store (system/plugins/tttos-store): dòng TTTOS Store dưới Javis Store, nút Quản lý TTTOS.
+       Bản này chưa có plugins_host.dashboard_assets nên nạp thẳng ở đây. -->
+  <link rel="stylesheet" href="/ext/tttos-store/static/app.css">
+  <script defer src="/ext/tttos-store/static/app.js"></script>
 </head>
 <body>
   <!-- Start-up screen (2026-11-09, boot-splash.js): on screen from the first paint, gone once the first page has its

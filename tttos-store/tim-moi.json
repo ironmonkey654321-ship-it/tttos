@@ -1,0 +1,2663 @@
+{
+ "luc": "2026-12-02 02:06",
+ "goi": [
+  {
+   "repo": "anthropics/skills",
+   "nhanh": "main",
+   "path": "skills/academy-guide",
+   "kieu": "skill",
+   "ten": "academy-guide",
+   "mo_ta": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\", \"what can Claude do\", \"teach me\", \"learn to use\"; questions about artifacts, projects, skills, plugin",
+   "license": "?",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 300,
+    "khi_dung": 2224
+   }
+  },
+  {
+   "repo": "anthropics/skills",
+   "nhanh": "main",
+   "path": "skills/discernment-nudge",
+   "kieu": "skill",
+   "ten": "discernment-nudge",
+   "mo_ta": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke this skill BEFORE finalizing your reply and then, if it applies, append 2-3 short follow-up questions",
+   "license": "?",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 298,
+    "khi_dung": 3110
+   }
+  },
+  {
+   "repo": "anthropics/skills",
+   "nhanh": "main",
+   "path": "skills/doc-coauthoring",
+   "kieu": "skill",
+   "ten": "doc-coauthoring",
+   "mo_ta": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or ",
+   "license": "?",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 129,
+    "khi_dung": 4586
+   }
+  },
+  {
+   "repo": "anthropics/skills",
+   "nhanh": "main",
+   "path": "skills/pptx",
+   "kieu": "skill",
+   "ten": "pptx",
+   "mo_ta": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slid",
+   "license": "?",
+   "co_ma": true,
+   "so_tep": 58,
+   "token": {
+    "thuong_truc": 224,
+    "khi_dung": 8410
+   }
+  },
+  {
+   "repo": "anthropics/skills",
+   "nhanh": "main",
+   "path": "template",
+   "kieu": "skill",
+   "ten": "template-skill",
+   "mo_ta": "Replace with description of the skill and when Claude should use it.",
+   "license": "?",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 25,
+    "khi_dung": 41
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "bio-research/skills/instrument-data-to-allotrope",
+   "kieu": "skill",
+   "ten": "instrument-data-to-allotrope",
+   "mo_ta": "Convert laboratory instrument output files (PDF, CSV, Excel, TXT) to Allotrope Simple Model (ASM) JSON format or flattened 2D CSV. Use this skill when scientists need to standardize instrument data for LIMS systems, data lakes, or downstream analysis. Supports auto-detection of instrument types. Outputs include full ASM JSON, flattened CSV for easy import, and exportable Python code for data engin",
+   "license": "Apache-2.0",
+   "co_ma": true,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 179,
+    "khi_dung": 3079
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "bio-research/skills/nextflow-development",
+   "kieu": "skill",
+   "ten": "nextflow-development",
+   "mo_ta": "Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when analyzing RNA-seq, WGS/WES, or ATAC-seq data—either local FASTQs or public datasets from GEO/SRA. Triggers on nf-core, Nextflow, FASTQ analysis, variant calling, gene expression, differential expression, GEO reanalysis, GSE/GSM/SRR accessions, or samplesheet creation.",
+   "license": "Apache-2.0",
+   "co_ma": true,
+   "so_tep": 22,
+   "token": {
+    "thuong_truc": 111,
+    "khi_dung": 2568
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "bio-research/skills/scientific-problem-selection",
+   "kieu": "skill",
+   "ten": "scientific-problem-selection",
+   "mo_ta": "This skill should be used when scientists need help with research problem selection, project ideation, troubleshooting stuck projects, or strategic scientific decisions. Use this skill when users ask to pitch a new research idea, work through a project problem, evaluate project risks, plan research strategy, navigate decision trees, or get help choosing what scientific problem to work on. Typical ",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 179,
+    "khi_dung": 3308
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "bio-research/skills/scvi-tools",
+   "kieu": "skill",
+   "ten": "scvi-tools",
+   "mo_ta": "Deep learning for single-cell analysis using scvi-tools. This skill should be used when users need (1) data integration and batch correction with scVI/scANVI, (2) ATAC-seq analysis with PeakVI, (3) CITE-seq multi-modal analysis with totalVI, (4) multiome RNA+ATAC analysis with MultiVI, (5) spatial transcriptomics deconvolution with DestVI, (6) label transfer and reference mapping with scANVI/scArc",
+   "license": "Apache-2.0",
+   "co_ma": true,
+   "so_tep": 22,
+   "token": {
+    "thuong_truc": 201,
+    "khi_dung": 2180
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "bio-research/skills/single-cell-rna-qc",
+   "kieu": "skill",
+   "ten": "single-cell-rna-qc",
+   "mo_ta": "Performs quality control on single-cell RNA-seq data (.h5ad or .h5 files) using scverse best practices with MAD-based filtering and comprehensive visualizations. Use when users request QC analysis, filtering low-quality cells, assessing data quality, or following scverse/scanpy best practices for single-cell analysis.",
+   "license": "Apache-2.0",
+   "co_ma": true,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 101,
+    "khi_dung": 2352
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "bio-research/skills/start",
+   "kieu": "skill",
+   "ten": "start",
+   "mo_ta": "Set up your bio-research environment and explore available tools. Use when first getting oriented with the plugin, checking which literature, drug-discovery, or visualization MCP servers are connected, or surveying available analysis skills before starting a new project.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 81,
+    "khi_dung": 1024
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "cowork-plugin-management/skills/cowork-plugin-customizer",
+   "kieu": "skill",
+   "ten": "cowork-plugin-customizer",
+   "mo_ta": "Customize a Claude Code plugin for a specific organization's tools and workflows. Use when: customize plugin, set up plugin, configure plugin, tailor plugin, adjust plugin settings, customize plugin connectors, customize plugin skill, tweak plugin, modify plugin configuration.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 5,
+   "token": {
+    "thuong_truc": 93,
+    "khi_dung": 2835
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "cowork-plugin-management/skills/create-cowork-plugin",
+   "kieu": "skill",
+   "ten": "create-cowork-plugin",
+   "mo_ta": "Guide users through creating a new plugin from scratch in a cowork session. Use when users want to create a plugin, build a plugin, make a new plugin, develop a plugin, scaffold a plugin, start a plugin from scratch, or design a plugin. This skill requires Cowork mode with access to the outputs directory for delivering the final .plugin file.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 111,
+    "khi_dung": 3800
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "customer-support/skills/customer-escalation",
+   "kieu": "skill",
+   "ten": "customer-escalation",
+   "mo_ta": "Package an escalation for engineering, product, or leadership with full context. Use when a bug needs engineering attention beyond normal support, multiple customers report the same issue, a customer is threatening to churn, or an issue has sat unresolved past its SLA.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 84,
+    "khi_dung": 3323
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "customer-support/skills/draft-response",
+   "kieu": "skill",
+   "ten": "draft-response",
+   "mo_ta": "Draft a professional customer-facing response tailored to the situation and relationship. Use when answering a product question, responding to an escalation or outage, delivering bad news like a delay or won't-fix, declining a feature request, or replying to a billing issue.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 89,
+    "khi_dung": 4336
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "customer-support/skills/kb-article",
+   "kieu": "skill",
+   "ten": "kb-article",
+   "mo_ta": "Draft a knowledge base article from a resolved issue or common question. Use when a ticket resolution is worth documenting for self-service, the same question keeps coming up, a workaround needs to be published, or a known issue should be communicated to customers.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 87,
+    "khi_dung": 3655
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "customer-support/skills/ticket-triage",
+   "kieu": "skill",
+   "ten": "ticket-triage",
+   "mo_ta": "Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and needs categorization, assigning P1-P4 priority, deciding which team should handle it, or checking whether it's a duplicate or known issue before routing.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 81,
+    "khi_dung": 3358
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/analyze",
+   "kieu": "skill",
+   "ten": "analyze",
+   "mo_ta": "Answer data questions -- from quick lookups to full analyses. Use when looking up a single metric, investigating what's driving a trend or drop, comparing segments over time, or preparing a formal data report for stakeholders.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 73,
+    "khi_dung": 1306
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/build-dashboard",
+   "kieu": "skill",
+   "ten": "build-dashboard",
+   "mo_ta": "Build an interactive HTML dashboard with charts, filters, and tables. Use when creating an executive overview with KPI cards, turning query results into a shareable self-contained report, building a team monitoring snapshot, or needing multiple charts with filters in one browser-openable file.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 90,
+    "khi_dung": 6278
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/create-viz",
+   "kieu": "skill",
+   "ten": "create-viz",
+   "mo_ta": "Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a chart, selecting the right chart type for a trend or comparison, generating a plot for a report or presentation, or needing an interactive chart with hover and zoom.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 89,
+    "khi_dung": 1538
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/data-context-extractor",
+   "kieu": "skill",
+   "ten": "data-context-extractor",
+   "mo_ta": "Generate or improve a company-specific data analysis skill by extracting tribal knowledge from analysts. BOOTSTRAP MODE - Triggers: \"Create a data context skill\", \"Set up data analysis for our warehouse\", \"Help me create a skill for our database\", \"Generate a data skill for [company]\" → Discovers schemas, asks key questions, generates initial skill with reference files ITERATION MODE - Triggers: \"",
+   "license": "Apache-2.0",
+   "co_ma": true,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 243,
+    "khi_dung": 2098
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/data-visualization",
+   "kieu": "skill",
+   "ten": "data-visualization",
+   "mo_ta": "Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choosing the right chart type for a dataset, creating publication-quality figures, or applying design principles like accessibility and color theory.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 3156
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/explore-data",
+   "kieu": "skill",
+   "ten": "explore-data",
+   "mo_ta": "Profile and explore a dataset to understand its shape, quality, and patterns. Use when encountering a new table or file, checking null rates and column distributions, spotting data quality issues like duplicates or suspicious values, or deciding which dimensions and metrics to analyze.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 87,
+    "khi_dung": 3403
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/sql-queries",
+   "kieu": "skill",
+   "ten": "sql-queries",
+   "mo_ta": "Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc.). Use when writing queries, optimizing slow SQL, translating between dialects, or building complex analytical queries with CTEs, window functions, or aggregations.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 86,
+    "khi_dung": 3156
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/statistical-analysis",
+   "kieu": "skill",
+   "ten": "statistical-analysis",
+   "mo_ta": "Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing. Use when analyzing distributions, testing for significance, detecting anomalies, computing correlations, or interpreting statistical results.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 82,
+    "khi_dung": 3083
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/validate-data",
+   "kieu": "skill",
+   "ten": "validate-data",
+   "mo_ta": "QA an analysis before sharing -- methodology, accuracy, and bias checks. Use when reviewing an analysis before a stakeholder presentation, spot-checking calculations and aggregation logic, verifying a SQL query's results look right, or assessing whether conclusions are actually supported by the data.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 94,
+    "khi_dung": 4434
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "data/skills/write-query",
+   "kieu": "skill",
+   "ten": "write-query",
+   "mo_ta": "Write optimized SQL for your dialect with best practices. Use when translating a natural-language data need into SQL, building a multi-CTE query with joins and aggregations, optimizing a query against a large partitioned table, or getting dialect-specific syntax for Snowflake, BigQuery, Postgres, etc.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 93,
+    "khi_dung": 1412
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "design/skills/accessibility-review",
+   "kieu": "skill",
+   "ten": "accessibility-review",
+   "mo_ta": "Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with \"audit accessibility\", \"check a11y\", \"is this accessible?\", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 86,
+    "khi_dung": 1319
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "design/skills/design-critique",
+   "kieu": "skill",
+   "ten": "design-critique",
+   "mo_ta": "Get structured design feedback on usability, hierarchy, and consistency. Trigger with \"review this design\", \"critique this mockup\", \"what do you think of this screen?\", or when sharing a Figma link or screenshot for feedback at any stage from exploration to final polish.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 84,
+    "khi_dung": 1164
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "design/skills/design-handoff",
+   "kieu": "skill",
+   "ten": "design-handoff",
+   "mo_ta": "Generate developer handoff specs from a design. Use when a design is ready for engineering and needs a spec sheet covering layout, design tokens, component props, interaction states, responsive breakpoints, edge cases, and animation details.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 76,
+    "khi_dung": 1206
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "design/skills/research-synthesis",
+   "kieu": "skill",
+   "ten": "research-synthesis",
+   "mo_ta": "Synthesize user research into themes, insights, and recommendations. Use when you have interview transcripts, survey results, usability test notes, support tickets, or NPS responses that need to be distilled into patterns, user segments, and prioritized next steps.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 81,
+    "khi_dung": 900
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "design/skills/user-research",
+   "kieu": "skill",
+   "ten": "user-research",
+   "mo_ta": "Plan, conduct, and synthesize user research. Trigger with \"user research plan\", \"interview guide\", \"usability test\", \"survey design\", \"research questions\", or when the user needs help with any aspect of understanding their users through research.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 532
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "design/skills/ux-copy",
+   "kieu": "skill",
+   "ten": "ux-copy",
+   "mo_ta": "Write or review UX copy — microcopy, error messages, empty states, CTAs. Trigger with \"write copy for\", \"what should this button say?\", \"review this error message\", or when naming a CTA, wording a confirmation dialog, filling an empty state, or writing onboarding text.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 86,
+    "khi_dung": 1025
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/architecture",
+   "kieu": "skill",
+   "ten": "architecture",
+   "mo_ta": "Create or evaluate an architecture decision record (ADR). Use when choosing between technologies (e.g., Kafka vs SQS), documenting a design decision with trade-offs and consequences, reviewing a system design proposal, or designing a new component from requirements and constraints.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 87,
+    "khi_dung": 724
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/debug",
+   "kieu": "skill",
+   "ten": "debug",
+   "mo_ta": "Structured debugging session — reproduce, isolate, diagnose, and fix. Trigger with an error message or stack trace, \"this works in staging but not prod\", \"something broke after the deploy\", or when behavior diverges from expected and the cause isn't obvious.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 80,
+    "khi_dung": 895
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/deploy-checklist",
+   "kieu": "skill",
+   "ten": "deploy-checklist",
+   "mo_ta": "Pre-deployment verification checklist. Use when about to ship a release, deploying a change with database migrations or feature flags, verifying CI status and approvals before going to production, or documenting rollback triggers ahead of time.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 79,
+    "khi_dung": 733
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/documentation",
+   "kieu": "skill",
+   "ten": "documentation",
+   "mo_ta": "Write and maintain technical documentation. Trigger with \"write docs for\", \"document this\", \"create a README\", \"write a runbook\", \"onboarding guide\", or when the user needs help with any form of technical writing — API docs, architecture docs, or operational runbooks.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 85,
+    "khi_dung": 452
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/incident-response",
+   "kieu": "skill",
+   "ten": "incident-response",
+   "mo_ta": "Run an incident response workflow — triage, communicate, and write postmortem. Trigger with \"we have an incident\", \"production is down\", an alert that needs severity assessment, a status update mid-incident, or when writing a blameless postmortem after resolution.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 84,
+    "khi_dung": 1326
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/standup",
+   "kieu": "skill",
+   "ten": "standup",
+   "mo_ta": "Generate a standup update from recent activity. Use when preparing for daily standup, summarizing yesterday's commits and PRs and ticket moves, formatting work into yesterday/today/blockers, or structuring a few rough notes into a shareable update.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 76,
+    "khi_dung": 784
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/system-design",
+   "kieu": "skill",
+   "ten": "system-design",
+   "mo_ta": "Design systems, services, and architectures. Trigger with \"design a system for\", \"how should we architect\", \"system design for\", \"what's the right architecture for\", or when the user needs help with API design, data modeling, or service boundaries.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 389
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/tech-debt",
+   "kieu": "skill",
+   "ten": "tech-debt",
+   "mo_ta": "Identify, categorize, and prioritize technical debt. Trigger with \"tech debt\", \"technical debt audit\", \"what should we refactor\", \"code health\", or when the user asks about code quality, refactoring priorities, or maintenance backlog.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 72,
+    "khi_dung": 442
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "engineering/skills/testing-strategy",
+   "kieu": "skill",
+   "ten": "testing-strategy",
+   "mo_ta": "Design test strategies and test plans. Trigger with \"how should we test\", \"test strategy for\", \"write tests for\", \"test plan\", \"what tests do we need\", or when the user needs help with testing approaches, coverage, or test architecture.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 76,
+    "khi_dung": 368
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "enterprise-search/skills/digest",
+   "kieu": "skill",
+   "ten": "digest",
+   "mo_ta": "Generate a daily or weekly digest of activity across all connected sources. Use when catching up after time away, starting the day and wanting a summary of mentions and action items, or reviewing a week's decisions and document updates grouped by project.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 79,
+    "khi_dung": 1648
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "enterprise-search/skills/knowledge-synthesis",
+   "kieu": "skill",
+   "ten": "knowledge-synthesis",
+   "mo_ta": "Combines search results from multiple sources into coherent, deduplicated answers with source attribution. Handles confidence scoring based on freshness and authority, and summarizes large result sets effectively.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 67,
+    "khi_dung": 2471
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "enterprise-search/skills/search-strategy",
+   "kieu": "skill",
+   "ten": "search-strategy",
+   "mo_ta": "Query decomposition and multi-source search orchestration. Breaks natural language questions into targeted searches per source, translates queries into source-specific syntax, ranks results by relevance, and handles ambiguity and fallback strategies.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 76,
+    "khi_dung": 2118
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "enterprise-search/skills/search",
+   "kieu": "skill",
+   "ten": "search",
+   "mo_ta": "Search across all connected sources in one query. Trigger with \"find that doc about...\", \"what did we decide on...\", \"where was the conversation about...\", or when looking for a decision, document, or discussion that could live in chat, email, cloud storage, or a project tracker.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 87,
+    "khi_dung": 1943
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "enterprise-search/skills/source-management",
+   "kieu": "skill",
+   "ten": "source-management",
+   "mo_ta": "Manages connected MCP sources for enterprise search. Detects available sources, guides users to connect new ones, handles source priority ordering, and manages rate limiting awareness.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 60,
+    "khi_dung": 1684
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/audit-support",
+   "kieu": "skill",
+   "ten": "audit-support",
+   "mo_ta": "Support SOX 404 compliance with control testing methodology, sample selection, and documentation standards. Use when generating testing workpapers, selecting audit samples, classifying control deficiencies, or preparing for internal or external audits.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 4933
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/close-management",
+   "kieu": "skill",
+   "ten": "close-management",
+   "mo_ta": "Manage the month-end close process with task sequencing, dependencies, and status tracking. Use when planning the close calendar, tracking close progress, identifying blockers, or sequencing close activities by day.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 70,
+    "khi_dung": 3088
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/financial-statements",
+   "kieu": "skill",
+   "ten": "financial-statements",
+   "mo_ta": "Generate financial statements (income statement, balance sheet, cash flow) with period-over-period comparison and variance analysis. Use when preparing a monthly or quarterly P&L, closing the books and need to flag material variances, comparing actuals to budget, building a financial summary for leadership review, or looking up GAAP presentation requirements and period-end adjustments.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 118,
+    "khi_dung": 3942
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/journal-entry-prep",
+   "kieu": "skill",
+   "ten": "journal-entry-prep",
+   "mo_ta": "Prepare journal entries with proper debits, credits, and supporting documentation for month-end close. Use when booking accruals, prepaid amortization, fixed asset depreciation, payroll entries, revenue recognition, or any manual journal entry.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 2351
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/journal-entry",
+   "kieu": "skill",
+   "ten": "journal-entry",
+   "mo_ta": "Prepare journal entries with proper debits, credits, and supporting detail. Use when booking month-end accruals (AP, payroll, prepaid), recording depreciation or amortization, posting revenue recognition or deferred revenue adjustments, or documenting an entry for audit review.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 84,
+    "khi_dung": 1516
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/reconciliation",
+   "kieu": "skill",
+   "ten": "reconciliation",
+   "mo_ta": "Reconcile accounts by comparing GL balances to subledgers, bank statements, or third-party data. Use when performing bank reconciliations, GL-to-subledger recs, intercompany reconciliations, or identifying and categorizing reconciling items.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 73,
+    "khi_dung": 2375
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/sox-testing",
+   "kieu": "skill",
+   "ten": "sox-testing",
+   "mo_ta": "Generate SOX sample selections, testing workpapers, and control assessments. Use when planning quarterly or annual SOX 404 testing, pulling a sample for a control (revenue, P2P, ITGC, close), building a testing workpaper template, or evaluating and classifying a control deficiency.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 86,
+    "khi_dung": 2655
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "finance/skills/variance-analysis",
+   "kieu": "skill",
+   "ten": "variance-analysis",
+   "mo_ta": "Decompose financial variances into drivers with narrative explanations and waterfall analysis. Use when analyzing budget vs. actual, period-over-period changes, revenue or expense variances, or preparing variance commentary for leadership.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 76,
+    "khi_dung": 3292
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/comp-analysis",
+   "kieu": "skill",
+   "ten": "comp-analysis",
+   "mo_ta": "Analyze compensation — benchmarking, band placement, and equity modeling. Trigger with \"what should we pay a [role]\", \"is this offer competitive\", \"model this equity grant\", or when uploading comp data to find outliers and retention risks.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 75,
+    "khi_dung": 970
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/draft-offer",
+   "kieu": "skill",
+   "ten": "draft-offer",
+   "mo_ta": "Draft an offer letter with comp details and terms. Use when a candidate is ready for an offer, assembling a total comp package (base, equity, signing bonus), writing the offer letter text itself, or prepping negotiation guidance for the hiring manager.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 79,
+    "khi_dung": 705
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/interview-prep",
+   "kieu": "skill",
+   "ten": "interview-prep",
+   "mo_ta": "Create structured interview plans with competency-based questions and scorecards. Trigger with \"interview plan for\", \"interview questions for\", \"how should we interview\", \"scorecard for\", or when the user is preparing to interview candidates.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 422
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/org-planning",
+   "kieu": "skill",
+   "ten": "org-planning",
+   "mo_ta": "Headcount planning, org design, and team structure optimization. Trigger with \"org planning\", \"headcount plan\", \"team structure\", \"reorg\", \"who should we hire next\", or when the user is thinking about team size, reporting structure, or organizational design.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 80,
+    "khi_dung": 378
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/people-report",
+   "kieu": "skill",
+   "ten": "people-report",
+   "mo_ta": "Generate headcount, attrition, diversity, or org health reports. Use when pulling a headcount snapshot for leadership, analyzing turnover trends by team, preparing diversity representation metrics, or assessing span of control and flight risk across the org.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 81,
+    "khi_dung": 819
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/performance-review",
+   "kieu": "skill",
+   "ten": "performance-review",
+   "mo_ta": "Structure a performance review with self-assessment, manager template, and calibration prep. Use when review season kicks off and you need a self-assessment template, writing a manager review for a direct report, prepping rating distributions and promotion cases for calibration, or turning vague feedback into specific behavioral examples.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 107,
+    "khi_dung": 1460
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/policy-lookup",
+   "kieu": "skill",
+   "ten": "policy-lookup",
+   "mo_ta": "Find and explain company policies in plain language. Trigger with \"what's our PTO policy\", \"can I work remotely from another country\", \"how do expenses work\", or any plain-language question about benefits, travel, leave, or handbook rules.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 73,
+    "khi_dung": 1063
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "human-resources/skills/recruiting-pipeline",
+   "kieu": "skill",
+   "ten": "recruiting-pipeline",
+   "mo_ta": "Track and manage recruiting pipeline stages. Trigger with \"recruiting update\", \"candidate pipeline\", \"how many candidates\", \"hiring status\", or when the user discusses sourcing, screening, interviewing, or extending offers.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 70,
+    "khi_dung": 364
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/brief",
+   "kieu": "skill",
+   "ten": "brief",
+   "mo_ta": "Generate contextual briefings for legal work — daily summary, topic research, or incident response. Use when starting your day and need a scan of legal-relevant items across email, calendar, and contracts, when researching a specific legal question across internal sources, or when a developing situation (data breach, litigation threat, regulatory inquiry) needs rapid context.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 115,
+    "khi_dung": 2066
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/compliance-check",
+   "kieu": "skill",
+   "ten": "compliance-check",
+   "mo_ta": "Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, required approvals, and risk areas. Use when launching a feature that touches personal data, when marketing or product proposes something with regulatory implications, or when you need to know which approvals and jurisdictional requirements apply before proceeding.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 117,
+    "khi_dung": 4393
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/legal-response",
+   "kieu": "skill",
+   "ten": "legal-response",
+   "mo_ta": "Generate a response to a common legal inquiry using configured templates, with built-in escalation checks for situations that shouldn't use a templated reply. Use when responding to data subject requests, litigation hold notices, vendor legal questions, NDA requests from business teams, or subpoenas.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 94,
+    "khi_dung": 4738
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/legal-risk-assessment",
+   "kieu": "skill",
+   "ten": "legal-risk-assessment",
+   "mo_ta": "Assess and classify legal risks using a severity-by-likelihood framework with escalation criteria. Use when evaluating contract risk, assessing deal exposure, classifying issues by severity, or determining whether a matter needs senior counsel or outside legal review.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 90,
+    "khi_dung": 3730
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/meeting-briefing",
+   "kieu": "skill",
+   "ten": "meeting-briefing",
+   "mo_ta": "Prepare structured briefings for meetings with legal relevance and track resulting action items. Use when preparing for contract negotiations, board meetings, compliance reviews, or any meeting where legal context, background research, or action tracking is needed.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 85,
+    "khi_dung": 2669
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/review-contract",
+   "kieu": "skill",
+   "ten": "review-contract",
+   "mo_ta": "Review a contract against your organization's negotiation playbook — flag deviations, generate redlines, provide business impact analysis. Use when reviewing vendor or customer agreements, when you need clause-by-clause analysis against standard positions, or when preparing a negotiation strategy with prioritized redlines and fallback positions.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 102,
+    "khi_dung": 4898
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/signature-request",
+   "kieu": "skill",
+   "ten": "signature-request",
+   "mo_ta": "Prepare and route a document for e-signature — run a pre-signature checklist, configure signing order, and send for execution. Use when a contract is finalized and ready to sign, when verifying entity names, exhibits, and signature blocks before sending, or when setting up an envelope with sequential or parallel signers.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 103,
+    "khi_dung": 1040
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/triage-nda",
+   "kieu": "skill",
+   "ten": "triage-nda",
+   "mo_ta": "Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal review). Use when a new NDA arrives from sales or business development, when screening for embedded non-solicits, non-competes, or missing carveouts, or when deciding whether an NDA can be signed under standard delegation.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 104,
+    "khi_dung": 4342
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "legal/skills/vendor-check",
+   "kieu": "skill",
+   "ten": "vendor-check",
+   "mo_ta": "Check the status of existing agreements with a vendor across all connected systems — CLM, CRM, email, and document storage — with gap analysis and upcoming deadlines. Use when onboarding or renewing a vendor, when you need a consolidated view of what's signed and what's missing (MSA, DPA, SOW), or when checking for approaching expirations and surviving obligations.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 109,
+    "khi_dung": 1654
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/capacity-plan",
+   "kieu": "skill",
+   "ten": "capacity-plan",
+   "mo_ta": "Plan resource capacity — workload analysis and utilization forecasting. Use when heading into quarterly planning, the team feels overallocated and you need the numbers, deciding whether to hire or deprioritize, or stress-testing whether upcoming projects fit the people you have.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 83,
+    "khi_dung": 1047
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/change-request",
+   "kieu": "skill",
+   "ten": "change-request",
+   "mo_ta": "Create a change management request with impact analysis and rollback plan. Use when proposing a system or process change that needs approval, preparing a change record for CAB review, documenting risk and rollback steps before a deployment, or planning stakeholder communications for a rollout.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 93,
+    "khi_dung": 1139
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/compliance-tracking",
+   "kieu": "skill",
+   "ten": "compliance-tracking",
+   "mo_ta": "Track compliance requirements and audit readiness. Trigger with \"compliance\", \"audit prep\", \"SOC 2\", \"ISO 27001\", \"GDPR\", \"regulatory requirement\", or when the user needs help tracking, preparing for, or documenting compliance activities.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 75,
+    "khi_dung": 475
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/process-doc",
+   "kieu": "skill",
+   "ten": "process-doc",
+   "mo_ta": "Document a business process — flowcharts, RACI, and SOPs. Use when formalizing a process that lives in someone's head, building a RACI to clarify who owns what, writing an SOP for a handoff or audit, or capturing the exceptions and edge cases of how work actually gets done.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 86,
+    "khi_dung": 742
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/process-optimization",
+   "kieu": "skill",
+   "ten": "process-optimization",
+   "mo_ta": "Analyze and improve business processes. Trigger with \"this process is slow\", \"how can we improve\", \"streamline this workflow\", \"too many steps\", \"bottleneck\", or when the user describes an inefficient process they want to fix.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 70,
+    "khi_dung": 381
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/risk-assessment",
+   "kieu": "skill",
+   "ten": "risk-assessment",
+   "mo_ta": "Identify, assess, and mitigate operational risks. Trigger with \"what are the risks\", \"risk assessment\", \"risk register\", \"what could go wrong\", or when the user is evaluating risks associated with a project, vendor, process, or decision.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 75,
+    "khi_dung": 490
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/runbook",
+   "kieu": "skill",
+   "ten": "runbook",
+   "mo_ta": "Create or update an operational runbook for a recurring task or procedure. Use when documenting a task that on-call or ops needs to run repeatably, turning tribal knowledge into exact step-by-step commands, adding troubleshooting and rollback steps to an existing procedure, or writing escalation paths for when things go wrong.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 101,
+    "khi_dung": 762
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/status-report",
+   "kieu": "skill",
+   "ten": "status-report",
+   "mo_ta": "Generate a status report with KPIs, risks, and action items. Use when writing a weekly or monthly update for leadership, summarizing project health with green/yellow/red status, surfacing risks and decisions that need stakeholder attention, or turning a pile of project tracker activity into a readable narrative.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 96,
+    "khi_dung": 779
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "operations/skills/vendor-review",
+   "kieu": "skill",
+   "ten": "vendor-review",
+   "mo_ta": "Evaluate a vendor — cost analysis, risk assessment, and recommendation. Use when reviewing a new vendor proposal, deciding whether to renew or replace a contract, comparing two vendors side-by-side, or building a TCO breakdown and negotiation points before procurement sign-off.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 90,
+    "khi_dung": 945
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/apollo/skills/enrich-lead",
+   "kieu": "skill",
+   "ten": "enrich-lead",
+   "mo_ta": "Instant lead enrichment. Drop a name, company, LinkedIn URL, or email and get the full contact card with email, phone, title, company intel, and next actions.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 48,
+    "khi_dung": 864
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/apollo/skills/prospect",
+   "kieu": "skill",
+   "ten": "prospect",
+   "mo_ta": "Full ICP-to-leads pipeline. Describe your ideal customer in plain English and get a ranked table of enriched decision-maker leads with emails and phone numbers.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 50,
+    "khi_dung": 1066
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/apollo/skills/sequence-load",
+   "kieu": "skill",
+   "ten": "sequence-load",
+   "mo_ta": "Find leads matching criteria and bulk-add them to an Apollo outreach sequence. Handles enrichment, contact creation, deduplication, and enrollment in one flow.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 51,
+    "khi_dung": 1184
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/brand-voice/skills/brand-voice-enforcement",
+   "kieu": "skill",
+   "ten": "brand-voice-enforcement",
+   "mo_ta": "This skill applies brand guidelines to content creation. It should be used when the user asks to \"write an email\", \"draft a proposal\", \"create a pitch deck\", \"write a LinkedIn post\", \"draft a presentation\", \"write a Slack message\", \"draft sales content\", or any content creation request where brand voice should be applied. Also triggers on \"on-brand\", \"brand voice\", \"enforce voice\", \"apply brand gu",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 215,
+    "khi_dung": 1599
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/brand-voice/skills/discover-brand",
+   "kieu": "skill",
+   "ten": "discover-brand",
+   "mo_ta": "This skill orchestrates autonomous discovery of brand materials across enterprise platforms (Notion, Confluence, Google Drive, Box, SharePoint, Figma, Gong, Granola, Slack). It should be used when the user asks to \"discover brand materials\", \"find brand documents\", \"search for brand guidelines\", \"audit brand content\", \"what brand materials do we have\", \"find our style guide\", \"where are our brand ",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 160,
+    "khi_dung": 2044
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/brand-voice/skills/guideline-generation",
+   "kieu": "skill",
+   "ten": "guideline-generation",
+   "mo_ta": "This skill generates, creates, or builds brand voice guidelines from source materials. It should be used when the user asks to \"generate brand guidelines\", \"create a style guide\", \"extract brand voice\", \"create guidelines from calls\", \"consolidate brand materials\", \"analyze my sales calls for brand voice\", \"build a brand playbook from documents\", \"synthesize a voice and tone guide\", or uploads bra",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 175,
+    "khi_dung": 2056
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/common-room/skills/compose-outreach",
+   "kieu": "skill",
+   "ten": "compose-outreach",
+   "mo_ta": "Generate personalized outreach messages using Common Room signals. Triggers on 'draft outreach to [person]', 'write an email to [name]', 'compose a message for [contact]', or any outreach drafting request.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 62,
+    "khi_dung": 1594
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/common-room/skills/contact-research",
+   "kieu": "skill",
+   "ten": "contact-research",
+   "mo_ta": "Research a specific person using Common Room data. Triggers on 'who is [name]', 'look up [email]', 'research [contact]', 'is [name] a warm lead', or any contact-level question.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 59,
+    "khi_dung": 1593
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/common-room/skills/prospect",
+   "kieu": "skill",
+   "ten": "prospect",
+   "mo_ta": "Build targeted account or contact lists using Common Room's Prospector. Triggers on 'find companies that match [criteria]', 'build a prospect list', 'find contacts at [type of company]', 'show me companies hiring [role]', or any list-building request.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 80,
+    "khi_dung": 1831
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/common-room/skills/weekly-prep-brief",
+   "kieu": "skill",
+   "ten": "weekly-prep-brief",
+   "mo_ta": "Generate a comprehensive weekly briefing for all external calls in the next 7 days. Triggers on 'weekly prep brief', 'prepare my week', 'what calls do I have this week', 'Monday prep', or any weekly planning request.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 70,
+    "khi_dung": 1578
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/slack/skills/slack-messaging",
+   "kieu": "skill",
+   "ten": "slack-messaging",
+   "mo_ta": "Guidance for composing well-formatted, effective Slack messages using mrkdwn syntax",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 30,
+    "khi_dung": 960
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/slack/skills/slack-search",
+   "kieu": "skill",
+   "ten": "slack-search",
+   "mo_ta": "Guidance for effectively searching Slack to find messages, files, channels, and people",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 30,
+    "khi_dung": 1174
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/build-zoom-bot",
+   "kieu": "skill",
+   "ten": "build-zoom-bot",
+   "mo_ta": "Build a Zoom meeting bot, recorder, or real-time media workflow. Use when joining meetings programmatically, processing live media or transcripts, or combining Meeting SDK, RTMS, and backend services.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 365
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/build-zoom-meeting-app",
+   "kieu": "skill",
+   "ten": "build-zoom-meeting-app",
+   "mo_ta": "Build or embed a Zoom meeting flow. Use when implementing Meeting SDK joins, web or mobile meeting embeds, meeting lifecycle flows, or when deciding between Meeting SDK and Video SDK.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 61,
+    "khi_dung": 381
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/choose-zoom-approach",
+   "kieu": "skill",
+   "ten": "choose-zoom-approach",
+   "mo_ta": "Choose the right Zoom architecture for a use case. Use when deciding between REST API, Webhooks, WebSockets, Meeting SDK, Video SDK, Zoom Apps SDK, Zoom MCP, Phone, Contact Center, or a hybrid approach.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 63,
+    "khi_dung": 551
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/cobrowse-sdk",
+   "kieu": "skill",
+   "ten": "zoom-cobrowse-sdk",
+   "mo_ta": "Reference skill for Zoom Cobrowse SDK. Use after routing to a collaborative-support workflow when implementing browser co-browsing, annotation tools, privacy masking, remote assist, or PIN-based session sharing.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 33,
+   "token": {
+    "thuong_truc": 67,
+    "khi_dung": 9437
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/contact-center",
+   "kieu": "skill",
+   "ten": "build-zoom-contact-center-app",
+   "mo_ta": "Reference skill for Zoom Contact Center. Use after routing to a contact-center workflow when implementing app, web, or native integrations; engagement context and state handling; campaigns; callbacks; or version-drift troubleshooting.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 27,
+   "token": {
+    "thuong_truc": 79,
+    "khi_dung": 1422
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/contact-center/android",
+   "kieu": "skill",
+   "ten": "contact-center/android",
+   "mo_ta": "Zoom Contact Center SDK for Android. Use for native Android chat/video/ZVA/scheduled callback integrations, campaign mode, service lifecycle, and rejoin handling.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 53,
+    "khi_dung": 486
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/contact-center/ios",
+   "kieu": "skill",
+   "ten": "contact-center/ios",
+   "mo_ta": "Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridging, rejoin flow, and callback handling.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 52,
+    "khi_dung": 469
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/contact-center/web",
+   "kieu": "skill",
+   "ten": "contact-center/web",
+   "mo_ta": "Zoom Contact Center SDK for Web. Use for web chat/video/campaign embeds, engagement event handling, app-context integrations, and Smart Embed postMessage workflows.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 54,
+    "khi_dung": 513
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/debug-zoom-integration",
+   "kieu": "skill",
+   "ten": "debug-zoom-integration",
+   "mo_ta": "Debug broken Zoom implementations quickly. Use when auth, webhooks, SDK joins, MCP transport, or real-time media workflows are failing and you need to isolate the layer before proposing a fix.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 333
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/debug-zoom",
+   "kieu": "skill",
+   "ten": "debug-zoom",
+   "mo_ta": "Debug a broken Zoom integration by isolating the failure point and routing into the right Zoom references. Use when auth, API, webhook, SDK, or MCP behavior is failing and you need a ranked hypothesis list plus verification steps.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 70,
+    "khi_dung": 393
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/design-mcp-workflow",
+   "kieu": "skill",
+   "ten": "design-mcp-workflow",
+   "mo_ta": "Design a Zoom MCP workflow for Claude. Use when deciding whether Zoom MCP fits a task, when planning tool-based AI workflows, or when separating MCP responsibilities from REST API responsibilities.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 61,
+    "khi_dung": 353
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/general",
+   "kieu": "skill",
+   "ten": "zoom-general",
+   "mo_ta": "Cross-product Zoom reference skill. Use after the workflow is clear when you need shared platform guidance, app-model comparisons, authentication context, scopes, marketplace considerations, or API-vs-MCP routing.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 73,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 7597
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk",
+   "kieu": "skill",
+   "ten": "build-zoom-meeting-sdk-app",
+   "mo_ta": "Reference skill for Zoom Meeting SDK. Use after routing to a meeting-embed workflow when implementing real Zoom meeting joins, platform-specific SDK behavior, auth and join flows, waiting room issues, or meeting bot patterns.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 144,
+   "token": {
+    "thuong_truc": 73,
+    "khi_dung": 3242
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/android",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-android",
+   "mo_ta": "Zoom Meeting SDK for Android native apps. Use when embedding Zoom meetings in Android with default/custom UI, PKCE + SDK auth, join/start flows, and Meeting SDK API integration.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 58,
+    "khi_dung": 509
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/electron",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-electron",
+   "mo_ta": "Zoom Meeting SDK for Electron desktop applications. Use when embedding Zoom meetings in an Electron app with the Node addon wrapper, JWT auth, join/start flows, settings controllers, and raw data integration.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 14,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 853
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/ios",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-ios",
+   "mo_ta": "Zoom Meeting SDK for iOS native apps. Use when embedding Zoom meetings in iOS with default/custom UI, PKCE + SDK auth, host start with ZAK, and mobile lifecycle handling.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 56,
+    "khi_dung": 398
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/linux",
+   "kieu": "skill",
+   "ten": "meeting-sdk/linux",
+   "mo_ta": "Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI integration for server-side automation",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 50,
+    "khi_dung": 4484
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/macos",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-macos",
+   "mo_ta": "Zoom Meeting SDK for macOS native apps. Use when embedding Zoom meetings in macOS with default/custom UI, PKCE + SDK auth, host start/join flows, and desktop meeting feature controllers.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 61,
+    "khi_dung": 411
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/react-native",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-react-native",
+   "mo_ta": "Zoom Meeting SDK for React Native. Use when embedding Zoom meetings in React Native iOS/Android apps with @zoom/meetingsdk-react-native, JWT auth, join/start flows, platform setup, and native bridge troubleshooting.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 18,
+   "token": {
+    "thuong_truc": 71,
+    "khi_dung": 1129
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/unreal",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-unreal",
+   "mo_ta": "Zoom Meeting SDK for Unreal Engine wrapper integrations. Use when building Unreal projects that embed Zoom meetings with C++ and Blueprint wrappers, including wrapper-to-SDK mapping concerns.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 62,
+    "khi_dung": 411
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/web",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-web",
+   "mo_ta": "Zoom Meeting SDK for Web - Embed Zoom meeting capabilities into web applications. Two integration options: Client View (full-page, familiar Zoom UI) and Component View (embeddable, Promise-based API). Includes SharedArrayBuffer setup for HD video, gallery view, and virtual backgrounds.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 21,
+   "token": {
+    "thuong_truc": 87,
+    "khi_dung": 9659
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/web/client-view",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-web-client-view",
+   "mo_ta": "Zoom Meeting SDK Web - Client View. Full-page Zoom meeting experience with the familiar Zoom interface. Uses ZoomMtg global singleton with callback-based API. Ideal for quick integration with minimal customization. Provides the same UI as Zoom Web Client.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 82,
+    "khi_dung": 4930
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/web/component-view",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-web-component-view",
+   "mo_ta": "Zoom Meeting SDK Web - Component View. Embeddable Zoom meeting components with Promise-based API for flexible integration. Ideal for React/Vue/Angular apps and custom layouts. Uses ZoomMtgEmbedded with async/await patterns and embeddable UI containers.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 82,
+    "khi_dung": 4068
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/meeting-sdk/windows",
+   "kieu": "skill",
+   "ten": "zoom-meeting-sdk-windows",
+   "mo_ta": "Zoom Meeting SDK for Windows - Native C++ SDK for embedding Zoom meetings into Windows desktop applications. Supports custom UI architecture with raw video/audio data, headless bots, and deep integration with meeting features. Includes SDK architecture patterns and Windows message loop handling.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 24,
+   "token": {
+    "thuong_truc": 90,
+    "khi_dung": 12371
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/oauth",
+   "kieu": "skill",
+   "ten": "zoom-oauth",
+   "mo_ta": "Reference skill for Zoom authentication. Use after routing to an auth workflow when choosing app credentials, grant types, scopes, token refresh behavior, or debugging Zoom OAuth failures.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 22,
+   "token": {
+    "thuong_truc": 60,
+    "khi_dung": 8484
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/phone",
+   "kieu": "skill",
+   "ten": "build-zoom-phone-integration",
+   "mo_ta": "Reference skill for Zoom Phone. Use after routing to a phone workflow when implementing OAuth, Phone APIs, webhooks, Smart Embed events, URI schemes, CRM or CTI dialers, or call handling automation.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 14,
+   "token": {
+    "thuong_truc": 68,
+    "khi_dung": 1240
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/plan-zoom-integration",
+   "kieu": "skill",
+   "ten": "plan-zoom-integration",
+   "mo_ta": "Turn a Zoom integration idea into an implementation plan with architecture, auth, and delivery milestones. Use when you need a practical build plan, phased delivery sequence, risk list, and next-step recommendation.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 70,
+    "khi_dung": 422
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/plan-zoom-product",
+   "kieu": "skill",
+   "ten": "plan-zoom-product",
+   "mo_ta": "Choose the right Zoom building surface for a use case and explain the tradeoffs clearly. Use when deciding between REST API, Webhooks, WebSockets, Meeting SDK, Video SDK, Zoom Apps SDK, Phone, Contact Center, or MCP for a specific product idea or integration goal.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 80,
+    "khi_dung": 460
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/probe-sdk",
+   "kieu": "skill",
+   "ten": "probe-sdk",
+   "mo_ta": "Reference skill for Zoom Probe SDK. Use after routing to a preflight workflow when testing browser compatibility, media permissions, audio or video diagnostics, and network readiness before users join.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 13,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 1038
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/rest-api",
+   "kieu": "skill",
+   "ten": "build-zoom-rest-api-app",
+   "mo_ta": "Reference skill for Zoom REST API. Use after choosing an API-based workflow when you need endpoint selection, resource-management patterns, OAuth requirements, rate-limit awareness, or API error debugging.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 56,
+   "token": {
+    "thuong_truc": 68,
+    "khi_dung": 7401
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/rivet-sdk",
+   "kieu": "skill",
+   "ten": "rivet-sdk",
+   "mo_ta": "Reference skill for Zoom Rivet SDK. Use after routing to a Rivet-based server workflow when implementing auth handling, webhook consumers, API wrappers, multi-module composition, or Lambda receiver patterns.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 13,
+   "token": {
+    "thuong_truc": 64,
+    "khi_dung": 1336
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/rtms",
+   "kieu": "skill",
+   "ten": "zoom-rtms",
+   "mo_ta": "Reference skill for Zoom RTMS. Use after routing to a live-media workflow when processing real-time audio, video, chat, transcripts, screen share, or contact-center voice streams.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 15,
+   "token": {
+    "thuong_truc": 59,
+    "khi_dung": 6890
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/scribe",
+   "kieu": "skill",
+   "ten": "scribe",
+   "mo_ta": "Reference skill for Zoom AI Services Scribe. Use after routing to a transcription workflow when handling uploaded or stored media, Build-platform JWT auth, fast mode transcription, batch jobs, or transcript pipeline design.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 69,
+    "khi_dung": 1757
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/setup-zoom-mcp",
+   "kieu": "skill",
+   "ten": "setup-zoom-mcp",
+   "mo_ta": "Decide when Zoom MCP is the right fit and produce a safe setup plan for Claude. Use when planning AI workflows over Zoom data, deciding between MCP and REST, or defining a hybrid MCP architecture.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 62,
+    "khi_dung": 370
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/setup-zoom-oauth",
+   "kieu": "skill",
+   "ten": "setup-zoom-oauth",
+   "mo_ta": "Implement Zoom authentication correctly. Use when setting up app credentials, choosing an OAuth grant, requesting scopes, handling token refresh, or debugging auth failures.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 56,
+    "khi_dung": 381
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/start",
+   "kieu": "skill",
+   "ten": "start",
+   "mo_ta": "Start here for any Zoom integration or app idea. Use when you need to choose the right Zoom surface, shape the architecture, or route into the correct implementation skill without reading the whole Zoom doc set first.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 67,
+    "khi_dung": 589
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/team-chat",
+   "kieu": "skill",
+   "ten": "build-zoom-team-chat-app",
+   "mo_ta": "Reference skill for Zoom Team Chat. Use after routing to a chat workflow when building user-scoped messaging integrations, chatbot experiences, rich cards, buttons, slash commands, or chat webhooks.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 38,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 6910
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/ui-toolkit",
+   "kieu": "skill",
+   "ten": "ui-toolkit/web",
+   "mo_ta": "Reference skill for Zoom Video SDK UI Toolkit. Use after routing to a web video workflow when you want prebuilt React UI instead of building a fully custom Video SDK interface.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 4,
+   "token": {
+    "thuong_truc": 59,
+    "khi_dung": 5179
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk",
+   "kieu": "skill",
+   "ten": "build-zoom-video-sdk-app",
+   "mo_ta": "Reference skill for Zoom Video SDK. Use after routing to a custom-session workflow when the user needs full control over the video experience rather than an actual Zoom meeting.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 145,
+   "token": {
+    "thuong_truc": 59,
+    "khi_dung": 4080
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/android",
+   "kieu": "skill",
+   "ten": "zoom-video-sdk-android",
+   "mo_ta": "Zoom Video SDK for Android native apps. Use when building custom Android video experiences with full UI control, session tokens, raw media options, and event-driven participant state.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 59,
+    "khi_dung": 400
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/flutter",
+   "kieu": "skill",
+   "ten": "zoom-video-sdk-flutter",
+   "mo_ta": "Zoom Video SDK for Flutter. Use when building custom video session apps in Flutter with flutter_zoom_videosdk, event-driven architecture, session lifecycle handling, and mobile platform integration patterns.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 14,
+   "token": {
+    "thuong_truc": 67,
+    "khi_dung": 890
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/ios",
+   "kieu": "skill",
+   "ten": "zoom-video-sdk-ios",
+   "mo_ta": "Zoom Video SDK for iOS native apps. Use when building custom iOS video sessions with full UI control, token-based session auth, and event-driven media/participant flows.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 54,
+    "khi_dung": 388
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/linux",
+   "kieu": "skill",
+   "ten": "video-sdk/linux",
+   "mo_ta": "Zoom Video SDK for Linux - C++ headless bots, raw audio/video capture/injection, Qt/GTK integration, Docker support",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 21,
+   "token": {
+    "thuong_truc": 39,
+    "khi_dung": 4459
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/macos",
+   "kieu": "skill",
+   "ten": "zoom-video-sdk-macos",
+   "mo_ta": "Zoom Video SDK for macOS native desktop apps. Use when building custom macOS video sessions with native UI control, tokenized join, and desktop-oriented media/device workflows.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 58,
+    "khi_dung": 398
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/react-native",
+   "kieu": "skill",
+   "ten": "zoom-video-sdk-react-native",
+   "mo_ta": "Zoom Video SDK for React Native. Use when building custom mobile video session experiences with @zoom/react-native-videosdk, event listeners, helper-based APIs, and backend JWT token flows.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 14,
+   "token": {
+    "thuong_truc": 63,
+    "khi_dung": 870
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/unity",
+   "kieu": "skill",
+   "ten": "zoom-video-sdk-unity",
+   "mo_ta": "Zoom Video SDK for Unity wrapper integrations. Use when building custom Unity-based video session experiences and mapping Unity scene/UI state to Video SDK events.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 11,
+   "token": {
+    "thuong_truc": 54,
+    "khi_dung": 398
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/web",
+   "kieu": "skill",
+   "ten": "video-sdk/web",
+   "mo_ta": "Zoom Video SDK for Web - JavaScript/TypeScript integration for browser-based video sessions, real-time communication, screen sharing, recording, and live transcription",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 18,
+   "token": {
+    "thuong_truc": 56,
+    "khi_dung": 7543
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/video-sdk/windows",
+   "kieu": "skill",
+   "ten": "video-sdk/windows",
+   "mo_ta": "Zoom Video SDK for Windows - C++ integration for video sessions, raw audio/video capture, screen sharing, recording, and real-time communication",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 23,
+   "token": {
+    "thuong_truc": 49,
+    "khi_dung": 11371
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/virtual-agent",
+   "kieu": "skill",
+   "ten": "build-zoom-virtual-agent",
+   "mo_ta": "Reference skill for Zoom Virtual Agent. Use after routing to a virtual-agent workflow when implementing web embeds, Android or iOS wrapper integrations, knowledge-base sync, lifecycle handling, or troubleshooting.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 23,
+   "token": {
+    "thuong_truc": 71,
+    "khi_dung": 960
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/virtual-agent/android",
+   "kieu": "skill",
+   "ten": "virtual-agent/android",
+   "mo_ta": "Zoom Virtual Agent Android integration via WebView. Use for Java/Kotlin bridge callbacks, native URL handling, support_handoff relay, and lifecycle-safe embedding.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 5,
+   "token": {
+    "thuong_truc": 54,
+    "khi_dung": 431
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/virtual-agent/ios",
+   "kieu": "skill",
+   "ten": "virtual-agent/ios",
+   "mo_ta": "Zoom Virtual Agent iOS integration via WKWebView. Use for Swift/Objective-C script injection, message handlers, support_handoff relay, and URL routing policies.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 5,
+   "token": {
+    "thuong_truc": 53,
+    "khi_dung": 408
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/virtual-agent/web",
+   "kieu": "skill",
+   "ten": "virtual-agent/web",
+   "mo_ta": "Zoom Virtual Agent SDK for web embeds. Use for campaign or entry ID chat launch, event-driven controls, user context updates, and CSP-safe deployment.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 5,
+   "token": {
+    "thuong_truc": 48,
+    "khi_dung": 433
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/webhooks",
+   "kieu": "skill",
+   "ten": "setup-zoom-webhooks",
+   "mo_ta": "Reference skill for Zoom webhooks. Use after routing to an event-driven workflow when implementing subscriptions, signature verification, delivery handling, retries, or event-type selection.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 8,
+   "token": {
+    "thuong_truc": 62,
+    "khi_dung": 1503
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/websockets",
+   "kieu": "skill",
+   "ten": "setup-zoom-websockets",
+   "mo_ta": "Reference skill for Zoom WebSockets. Use after routing to a low-latency event workflow when persistent connections, faster event delivery, or security constraints make WebSockets preferable to webhooks.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 68,
+    "khi_dung": 2160
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/zoom-apps-sdk",
+   "kieu": "skill",
+   "ten": "zoom-apps-sdk",
+   "mo_ta": "Reference skill for Zoom Apps SDK. Use after routing to an in-client app workflow when building web apps that run inside Zoom meetings, webinars, the main client, or Zoom Phone.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 24,
+   "token": {
+    "thuong_truc": 56,
+    "khi_dung": 7398
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/zoom-mcp",
+   "kieu": "skill",
+   "ten": "zoom-mcp",
+   "mo_ta": "Guidance for the bundled Zoom MCP connectors. Use after routing to an MCP workflow when planning or troubleshooting tool-based access to meetings, recordings, meeting assets, or transcripts. Route Zoom Docs requests to the dedicated Docs MCP server and Whiteboard-specific requests to `zoom-mcp/whiteboard`.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 14,
+   "token": {
+    "thuong_truc": 90,
+    "khi_dung": 2705
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "partner-built/zoom-plugin/skills/zoom-mcp/whiteboard",
+   "kieu": "skill",
+   "ten": "zoom-mcp/whiteboard",
+   "mo_ta": "Guidance for the bundled Zoom Whiteboard MCP connector. Use for Whiteboard MCP auth, endpoints, ID mapping, and tool workflows such as list_whiteboards and get_a_whiteboard. Prefer this skill when the request is specifically about Whiteboard MCP rather than general Zoom MCP.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 84,
+    "khi_dung": 915
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "pdf-viewer/skills/view-pdf",
+   "kieu": "skill",
+   "ten": "view-pdf",
+   "mo_ta": "Interactive PDF viewer. Use when the user wants to open, show, or view a PDF and collaborate on it visually — annotate, highlight, stamp, fill form fields, place signature/initials, or review markup together. Not for summarization or text extraction (use native Read instead).",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 85,
+    "khi_dung": 1842
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/metrics-review",
+   "kieu": "skill",
+   "ten": "metrics-review",
+   "mo_ta": "Review and analyze product metrics with trend analysis and actionable insights. Use when running a weekly, monthly, or quarterly metrics review, investigating a sudden spike or drop, comparing performance against targets, or turning raw numbers into a scorecard with recommended actions.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 90,
+    "khi_dung": 5376
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/product-brainstorming",
+   "kieu": "skill",
+   "ten": "product-brainstorming",
+   "mo_ta": "Brainstorm product ideas, explore problem spaces, and challenge assumptions as a thinking partner. Use when exploring a new opportunity, generating solutions to a product problem, stress-testing an idea, or when a PM needs to think out loud with a sharp sparring partner before converging on a direction.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 100,
+    "khi_dung": 4688
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/roadmap-update",
+   "kieu": "skill",
+   "ten": "roadmap-update",
+   "mo_ta": "Update, create, or reprioritize your product roadmap. Use when adding a new initiative and deciding what moves to make room, shifting priorities after new information comes in, moving timelines due to a dependency slip, or building a Now/Next/Later view from scratch.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 83,
+    "khi_dung": 3655
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/sprint-planning",
+   "kieu": "skill",
+   "ten": "sprint-planning",
+   "mo_ta": "Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. Use when kicking off a new sprint, sizing a backlog against team availability (accounting for PTO and meetings), deciding what's P0 vs. stretch, or handling carryover from the last sprint.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 85,
+    "khi_dung": 1057
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/stakeholder-update",
+   "kieu": "skill",
+   "ten": "stakeholder-update",
+   "mo_ta": "Generate a stakeholder update tailored to audience and cadence. Use when writing a weekly or monthly status for leadership, announcing a launch, escalating a risk or blocker, or translating the same progress into exec-brief, engineering-detail, or customer-facing versions.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 84,
+    "khi_dung": 4321
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/synthesize-research",
+   "kieu": "skill",
+   "ten": "synthesize-research",
+   "mo_ta": "Synthesize user research from interviews, surveys, and feedback into structured insights. Use when you have a pile of interview notes, survey responses, or support tickets to make sense of, need to extract themes and rank findings by frequency and impact, or want to turn raw feedback into roadmap recommendations.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 94,
+    "khi_dung": 4731
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "product-management/skills/write-spec",
+   "kieu": "skill",
+   "ten": "write-spec",
+   "mo_ta": "Write a feature spec or PRD from a problem statement or feature idea. Use when turning a vague idea or user request into a structured document, scoping a feature with goals and non-goals, defining success metrics and acceptance criteria, or breaking a big ask into a phased spec.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 89,
+    "khi_dung": 3660
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "productivity/skills/memory-management",
+   "kieu": "skill",
+   "ten": "memory-management",
+   "mo_ta": "Two-tier memory system that makes Claude a true workplace collaborator. Decodes shorthand, acronyms, nicknames, and internal language so Claude understands requests like a colleague would. CLAUDE.md for working memory, memory/ directory for the full knowledge base.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 85,
+    "khi_dung": 2598
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "productivity/skills/start",
+   "kieu": "skill",
+   "ten": "start",
+   "mo_ta": "Initialize the productivity system and open the dashboard. Use when setting up the plugin for the first time, bootstrapping working memory from your existing task list, or decoding the shorthand (nicknames, acronyms, project codenames) you use in your todos.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 78,
+    "khi_dung": 1467
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "productivity/skills/task-management",
+   "kieu": "skill",
+   "ten": "task-management",
+   "mo_ta": "Simple task management using a shared TASKS.md file. Reference this when the user asks about their tasks, wants to add/complete tasks, or needs help tracking commitments.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 56,
+    "khi_dung": 772
+   }
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "nhanh": "main",
+   "path": "productivity/skills/update",
+   "kieu": "skill",
+   "ten": "update",
+   "mo_ta": "Sync tasks and refresh memory from your current activity. Use when pulling new assignments from your project tracker into TASKS.md, triaging stale or overdue tasks, filling memory gaps for unknown people or projects, or running a comprehensive scan to catch todos buried in chat and email.",
+   "license": "Apache-2.0",
+   "co_ma": false,
+   "so_tep": 1,
+   "token": {
+    "thuong_truc": 87,
+    "khi_dung": 1498
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/chief-of-staff",
+   "kieu": "skill",
+   "ten": "chief-of-staff",
+   "mo_ta": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 43,
+    "khi_dung": 1317
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/claude-handoff",
+   "kieu": "skill",
+   "ten": "claude-handoff",
+   "mo_ta": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 34,
+    "khi_dung": 416
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/loop-me",
+   "kieu": "skill",
+   "ten": "loop-me",
+   "mo_ta": "Grill me about specs for the workflows I want to build, within this workspace.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 28,
+    "khi_dung": 764
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/perfect-docs",
+   "kieu": "skill",
+   "ten": "perfect-docs",
+   "mo_ta": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a chec",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 8,
+   "token": {
+    "thuong_truc": 136,
+    "khi_dung": 1436
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/setup-ts-deep-modules",
+   "kieu": "skill",
+   "ten": "setup-ts-deep-modules",
+   "mo_ta": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+   "license": "MIT",
+   "co_ma": true,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 61,
+    "khi_dung": 2198
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/software-factory",
+   "kieu": "skill",
+   "ten": "software-factory",
+   "mo_ta": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 6,
+   "token": {
+    "thuong_truc": 35,
+    "khi_dung": 1712
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/writing-beats",
+   "kieu": "skill",
+   "ten": "writing-beats",
+   "mo_ta": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 37,
+    "khi_dung": 1416
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/writing-fragments",
+   "kieu": "skill",
+   "ten": "writing-fragments",
+   "mo_ta": "Writing, explore: mine raw fragments, no structure yet.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 21,
+    "khi_dung": 1063
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/in-progress/writing-shape",
+   "kieu": "skill",
+   "ten": "writing-shape",
+   "mo_ta": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 27,
+    "khi_dung": 1745
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/misc/git-guardrails-claude-code",
+   "kieu": "skill",
+   "ten": "git-guardrails-claude-code",
+   "mo_ta": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+   "license": "MIT",
+   "co_ma": true,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 82,
+    "khi_dung": 626
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/misc/migrate-to-shoehorn",
+   "kieu": "skill",
+   "ten": "migrate-to-shoehorn",
+   "mo_ta": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 54,
+    "khi_dung": 796
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/misc/scaffold-exercises",
+   "kieu": "skill",
+   "ten": "scaffold-exercises",
+   "mo_ta": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 65,
+    "khi_dung": 1063
+   }
+  },
+  {
+   "repo": "mattpocock/skills",
+   "nhanh": "main",
+   "path": "skills/misc/setup-pre-commit",
+   "kieu": "skill",
+   "ten": "setup-pre-commit",
+   "mo_ta": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+   "license": "MIT",
+   "co_ma": false,
+   "so_tep": 2,
+   "token": {
+    "thuong_truc": 75,
+    "khi_dung": 664
+   }
+  },
+  {
+   "repo": "coreyhaines31/marketingskills",
+   "nhanh": "main",
+   "path": "skills/reverse-engineer-marketing",
+   "kieu": "skill",
+   "ten": "reverse-engineer-marketing",
+   "mo_ta": "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, ending in plays routed to other skills. Also finds where competitors are weak. For a snapshot profile, see competitor-profiling. For comparison",
+   "license": "MIT",
+   "co_ma": true,
+   "so_tep": 45,
+   "token": {
+    "thuong_truc": 136,
+    "khi_dung": 8614
+   }
+  },
+  {
+   "repo": "remotion-dev/skills",
+   "nhanh": "main",
+   "path": "skills/remotion-elements",
+   "kieu": "skill",
+   "ten": "remotion-elements",
+   "mo_ta": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element library URL, or when a video needs a ready-made component.",
+   "license": "?",
+   "co_ma": false,
+   "so_tep": 3,
+   "token": {
+    "thuong_truc": 108,
+    "khi_dung": 1566
+   }
+  }
+ ],
+ "javis_can_cap_nhat": [],
+ "loi": [],
+ "token_ai": 0
+}

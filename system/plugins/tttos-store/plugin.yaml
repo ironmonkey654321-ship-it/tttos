@@ -1,0 +1,15 @@
+name: TTTOS Store
+name_en: "TTTOS Store"
+slug: tttos-store
+version: 1.0.0
+description: Kho gói TTTOS chạy song song với Javis Store. Thêm dòng "TTTOS Store" dưới Javis Store trên thanh bên; Javis Store chỉ hiện gói của kho Javis, TTTOS Store chỉ hiện gói của kho TTTOS (thư mục tttos-store hoặc repo GitHub ghi trong settings.json, packs.tttos_stores).
+description_en: "TTTOS package store running beside the Javis Store, with its own row under Javis Store in the side bar."
+author: Tạ Thanh Tâm
+enabled: true
+min_mode: readonly
+tools: []
+hooks: []
+dashboard_js:
+  - static/app.js
+dashboard_css:
+  - static/app.css

@@ -1,0 +1,68 @@
+/* tttos-store plugin. Đang ở TTTOS Store thì dòng Javis Store thôi sáng (dòng TTTOS Store sáng thay). */
+html.tttos-on .rail-item[data-page="packs"].active:not(.tttos-rail) {
+  background: transparent !important; color: inherit !important; box-shadow: none !important; font-weight: inherit !important;
+}
+html.tttos-on .rail-item[data-page="packs"].active:not(.tttos-rail)::before,
+html.tttos-on .rail-item[data-page="packs"].active:not(.tttos-rail)::after { display: none !important; }
+
+/* nhãn trên thẻ */
+.tttos-caitu { font-size: 12px; opacity: .75; margin: 4px 0; }
+.tttos-ton { font-size: 12px; margin: 4px 0; padding: 2px 8px; border-radius: 6px; display: inline-block; }
+.tttos-ton-nhe { background: rgba(46, 160, 67, .12); color: #2e7d32; }
+.tttos-ton-vua { background: rgba(224, 163, 62, .15); color: #a86b00; }
+.tttos-ton-nang { background: rgba(211, 47, 47, .12); color: #c62828; }
+.tttos-kia { font-size: 13px; padding: 8px 10px; border-radius: 8px; background: rgba(120, 120, 120, .12); margin-bottom: 6px; }
+.tttos-canjv { font-size: 12px; color: #a86b00; margin: 4px 0; }
+.tttos-nho { font-size: 12px; opacity: .7; }
+.tttos-canh { padding: 8px 10px; border-left: 3px solid #e0a33e; background: rgba(224, 163, 62, .08); border-radius: 4px; }
+.tttos-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 0 0 12px; }
+.tttos-dem { background: #d9480f; color: #fff; border-radius: 10px; padding: 0 7px; font-size: 11px; margin-left: 4px; }
+.tttos-viec { font-size: 12px; opacity: .75; }
+
+/* hộp thoại */
+.tttos-nen { position: fixed; inset: 0; background: rgba(0, 0, 0, .35); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+.tttos-hop { background: var(--bg, #fff); color: var(--fg, inherit); border-radius: 12px; width: min(640px, 94vw); max-height: 88vh; display: flex; flex-direction: column; box-shadow: 0 10px 40px rgba(0,0,0,.25); }
+.tttos-hop-dau { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid rgba(127,127,127,.2); }
+.tttos-hop-than { padding: 12px 16px; overflow: auto; }
+.tttos-hop-chan { display: flex; gap: 8px; justify-content: flex-end; padding: 10px 16px; border-top: 1px solid rgba(127,127,127,.2); }
+.tttos-x { background: none; border: 0; font-size: 22px; cursor: pointer; line-height: 1; color: inherit; }
+@media (prefers-color-scheme: dark) { .tttos-hop { background: var(--bg, #1e1e1e); } }
+html[data-theme="dark"] .tttos-hop { background: #1e1e1e; }
+
+/* bảng quản lý */
+.tql .tttos-hop { width: min(1200px, 97vw); height: 90vh; max-height: 90vh; }
+.tql-tabs { display: flex; gap: 4px; border-bottom: 1px solid rgba(127,127,127,.25); margin-bottom: 10px; }
+.tql-tab { background: none; border: 0; padding: 8px 14px; cursor: pointer; color: inherit; border-bottom: 2px solid transparent; font-size: 14px; }
+.tql-tab.on { border-bottom-color: #d9480f; color: #d9480f; font-weight: 600; }
+.tql-dm { display: flex; gap: 12px; position: relative; }
+.tql-cay { width: 220px; flex: none; font-size: 13px; border-right: 1px solid rgba(127,127,127,.2); padding-right: 8px; }
+.tql-mon { padding: 5px 8px; border-radius: 6px; cursor: pointer; }
+.tql-mon:hover { background: rgba(127,127,127,.1); }
+.tql-mon.on { background: rgba(217,72,15,.12); color: #d9480f; font-weight: 600; }
+.tql-l { font-weight: 600; } .tql-n { padding-left: 20px; }
+.tql-phai { flex: 1; min-width: 0; }
+.tql-loc, .tql-hanh, .tql-hang { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+.tql-loc input { flex: 1; min-width: 160px; }
+.tql-tong { font-size: 12px; opacity: .8; margin: 6px 0; }
+.tql-bang { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tql-bang th, .tql-bang td { text-align: left; padding: 6px; border-bottom: 1px solid rgba(127,127,127,.15); vertical-align: top; }
+.tql-bang th { position: sticky; top: 0; background: var(--bg, #fafafa); font-weight: 600; }
+.tql-id { font-size: 11px; opacity: .6; }
+.tql-ma { font-size: 11px; background: rgba(224,163,62,.2); color: #a86b00; border-radius: 4px; padding: 0 5px; }
+.tql-ton-nhe { color: #2e7d32; } .tql-ton-vua { color: #a86b00; } .tql-ton-nang { color: #c62828; font-weight: 600; }
+.tql-mota { max-width: 380px; font-size: 12px; }
+.tql-ct { position: absolute; top: 0; right: 0; width: min(460px, 100%); max-height: 100%; overflow: auto; background: var(--bg, #fff); border: 1px solid rgba(127,127,127,.3); border-radius: 10px; padding: 12px 16px; box-shadow: -6px 0 24px rgba(0,0,0,.15); }
+html[data-theme="dark"] .tql-ct { background: #1e1e1e; }
+.tql-ct-x { position: absolute; right: 8px; top: 6px; }
+.tql-ct h3 { margin: 0 24px 4px 0; } .tql-ct h4 { margin: 12px 0 4px; }
+.tql-ct-nut { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.tql-td-thanh { height: 8px; background: rgba(127,127,127,.2); border-radius: 4px; overflow: hidden; margin-bottom: 8px; }
+.tql-td-thanh i { display: block; height: 100%; background: #d9480f; transition: width .3s; }
+.tql-td-ds { max-height: 50vh; overflow: auto; font-size: 13px; padding-left: 18px; }
+.tql-td-ds .ok { color: #2e7d32; } .tql-td-ds .loi { color: #c62828; }
+.tql-o { border: 1px solid rgba(127,127,127,.2); border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+.tql-viec { font-size: 12px; color: #d9480f; min-height: 16px; }
+.tql-pre { white-space: pre-wrap; font-size: 12px; max-height: 50vh; overflow: auto; }
+.tttos-nn { font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }
+.tql-nn { margin-left: auto; }
+.tttos-en { opacity: .8; font-style: italic; }

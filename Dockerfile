@@ -112,7 +112,8 @@ COPY . .
 # Non-root runtime user. Code stays root-owned + read-only; state on volumes.
 RUN useradd -u 10001 -m -d /home/javis javis \
     && mkdir -p /data/state /data/vault /brains /home/javis/.claude /home/javis/.codex \
-    && chown -R javis:javis /data /brains /home/javis \n    && (test -d /app/tttos-store && chown -R javis:javis /app/tttos-store || true)
+    && chown -R javis:javis /data /brains /home/javis \
+    && (test -d /app/tttos-store && chown -R javis:javis /app/tttos-store || true)
 
 # Writable state under /data; ALL second brains under /brains (mount riêng → git-backup được).
 ENV JAVIS_HOST=0.0.0.0 \
